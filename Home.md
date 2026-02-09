@@ -2,7 +2,7 @@ Welcome to the Tool_Hazard wiki!
 
 # Resident Evil 1-3
 
-## File Formats:
+## File Formats
 
 * BSS: This is exclusive to PS1 versions. The BSS file is a background archive, each room has its own archive with multiple backgrounds.
 * PCK: This is exclusive to the PC version of RE1 (1996). Similar to the above, this is a background archive.
@@ -18,7 +18,7 @@ Welcome to the Tool_Hazard wiki!
 * SAP: More or less "Sound Audio Pack" from RE2 (1998) PC - the tool supports loading, previewing, replacing parts of and export and even repacking both WAV and OGG (Vorbis OGG only works with Classic Rebirth patch installed).
 * ROFS#.DAT: For some reason CAPCOM decided to pack their game data into these ROFS archives either to prevent modification or to save space, either way, the tool supports unpacking them and the game can read them with some INI modifications, although if you're using Classic Rebirth it can read them directly without any INI modifications, however, it is best to use Classic Rebirth's own mod loading feature (mod_name/manifest.txt + any changed files you have, placed in that folder).
 
-## Others:
+## Others
 * Classic Rebirth: A **must use** quality of life fixes for the original three games to run well on modern systems, complete with controller configuration, better movie players (ffmpeg), mod support and more. By the awesome Gemini-Loboto3.
  * File Editor: More or less a port of Gemini's file editor tool, this generates PNG images which Classic Rebirth supports as replacement of files.
  * Installer: Easy to use installer and updater for Classic Rebirth, simply click, select the folder where your game is installed, and walla! All installed. Have fun, and don't forget to thank the creator himself (Gemini-Loboto3).
@@ -34,7 +34,7 @@ For downloading modifications (mods), refer to ModDB and Nexus Mods.
 * PET: These are 3D Models used in White Day (2001) similar to PangYa's 3D model format which also happens to be using the .PET file extension.
 * WAD: This is more or less the GoldSrc Wad format, the same format used in Valve's Half-Life game on PC. It holds texture data, mostly.
 
-## Others:
+## Others
 * Font Editor: This is a port of Emuiya's White Day font editor, fun stuff!
 
 # Usage
