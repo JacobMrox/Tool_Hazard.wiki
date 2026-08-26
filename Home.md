@@ -18,16 +18,6 @@ Welcome to the Tool_Hazard wiki!
 * SAP: More or less "Sound Audio Pack" from RE2 (1998) PC - the tool supports loading, previewing, replacing parts of and export and even repacking both WAV and OGG (Vorbis OGG only works with Classic Rebirth patch installed).
 * ROFS#.DAT: For some reason CAPCOM decided to pack their game data into these ROFS archives either to prevent modification or to save space, either way, the tool supports unpacking them and the game can read them with some INI modifications, although if you're using Classic Rebirth it can read them directly without any INI modifications, however, it is best to use Classic Rebirth's own mod loading feature (mod_name/manifest.txt + any changed files you have, placed in that folder).
 
-## Others
-* Classic Rebirth: A **must use** quality of life fixes for the original three games to run well on modern systems, complete with controller configuration, better movie players (ffmpeg), mod support and more. By the awesome Gemini-Loboto3.
- * File Editor: More or less a port of Gemini's file editor tool, this generates PNG images which Classic Rebirth supports as replacement of files.
- * Installer: Easy to use installer and updater for Classic Rebirth, simply click, select the folder where your game is installed, and walla! All installed. Have fun, and don't forget to thank the creator himself (Gemini-Loboto3).
-
-## More Information
-You can find more information at the [Resident Evil 123 Modding](https://www.tapatalk.com/groups/residentevil123/) Forum, [Classic RE Modifications Wiki](https://classicremodification.com/doku.php?id=start), among others.
-
-For downloading modifications (mods), refer to ModDB and Nexus Mods.
-
 # White Day (2001)
 ## File Formats
 * Nop: Nop files... like "Nope... I ain't doing this." Jokes aside, these are the game archive files, the tool supports unpacking and repacking them.
@@ -36,6 +26,19 @@ For downloading modifications (mods), refer to ModDB and Nexus Mods.
 
 ## Others
 * Font Editor: This is a port of Emuiya's White Day font editor, fun stuff!
+
+# Resident Evil 4
+* GCA DAT: File archives for the PC 2007 version of the game, these are archives containing game data, unpackable and repackable with Tool Hazard. The unpacked data must be placed [as is] in the game's root directory, if you modify them the game will prefer the unpacked data first so any changes will apply to the game.
+
+# Other Features
+* Classic Rebirth: A **must use** quality of life fixes for the original three games to run well on modern systems, complete with controller configuration, better movie players (ffmpeg), mod support and more. By the awesome Gemini-Loboto3.
+  * File Editor: More or less a port of Gemini's file editor tool, this generates PNG images which Classic Rebirth supports as replacement of files.
+  * Installer: Easy to use installer and updater for Classic Rebirth, simply click, select the folder where your game is installed, and walla! All installed. Have fun, and don't forget to thank the creator himself (Gemini-Loboto3).
+
+## More Information
+You can find more information at the [Resident Evil 123 Modding](https://www.tapatalk.com/groups/residentevil123/) Forum, [Classic RE Modifications Wiki](https://classicremodification.com/doku.php?id=start), among others.
+
+For downloading modifications (mods), refer to ModDB and Nexus Mods.
 
 # Usage
 
