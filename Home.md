@@ -35,13 +35,7 @@ Welcome to the Tool_Hazard wiki!
   * File Editor: More or less a port of Gemini's file editor tool, this generates PNG images which Classic Rebirth supports as replacement of files.
   * Installer: Easy to use installer and updater for Classic Rebirth, simply click, select the folder where your game is installed, and walla! All installed. Have fun, and don't forget to thank the creator himself (Gemini-Loboto3).
 
-## More Information
-You can find more information at the [Resident Evil 123 Modding](https://www.tapatalk.com/groups/residentevil123/) Forum, [Classic RE Modifications Wiki](https://classicremodification.com/doku.php?id=start), among others.
-
-For downloading modifications (mods), refer to ModDB and Nexus Mods.
-
-# Usage
-
-Using the tool is easy and straightforward, to learn how to use the mod support feature for RE/BIO games, refer to []().
-
-The Biohazard PIX and PS TIM viewer supports PIX Sheets, TIM Multipacks, and more... if the TIM File has multi-cluts, hold shift and press next / previous to see the other CLUTS.
+# More Information
+* You can find more information at the [Resident Evil 123 Modding](https://www.tapatalk.com/groups/residentevil123/) Forum, [Classic RE Modifications Wiki](https://classicremodification.com/doku.php?id=start), among others.
+* For downloading modifications (mods), refer to ModDB and Nexus Mods.
+* The Biohazard PIX and PS TIM viewer supports PIX Sheets, TIM Multipacks, and more... if the TIM File has multi-cluts, hold shift and press next / previous to see the other CLUTS.
