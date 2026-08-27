@@ -1,6 +1,7 @@
 Welcome to the Tool_Hazard wiki!
 
 # Resident Evil 1-3
+These games (1996-1999) run on CAPCOM's own proprietary engine.
 
 ## File Formats
 
@@ -19,6 +20,7 @@ Welcome to the Tool_Hazard wiki!
 * ROFS#.DAT: For some reason CAPCOM decided to pack their game data into these ROFS archives either to prevent modification or to save space, either way, the tool supports unpacking them and the game can read them with some INI modifications, although if you're using Classic Rebirth it can read them directly without any INI modifications, however, it is best to use Classic Rebirth's own mod loading feature (mod_name/manifest.txt + any changed files you have, placed in that folder).
 
 # White Day (2001)
+2001 Korean horror game, very obscure, received a cult following and a remake few years ago, this runs on Sonnori's proprietary WangReal Engine, which seems like a modification of GoldSrc or Quake engine.
 ## File Formats
 * Nop: Nop files... like "Nope... I ain't doing this." Jokes aside, these are the game archive files, the tool supports unpacking and repacking them.
 * PET: These are 3D Models used in White Day (2001) similar to PangYa's 3D model format which also happens to be using the .PET file extension.
@@ -40,6 +42,6 @@ Welcome to the Tool_Hazard wiki!
 * For downloading modifications (mods), refer to ModDB and Nexus Mods.
 * The Biohazard PIX and PS TIM viewer supports PIX Sheets, TIM Multipacks, and more... if the TIM File has multi-cluts, hold shift and press next / previous to see the other CLUTS.
 * Mod SDK: Software Development kit for kickstarting your mod (includes DLL sample to do code-changing game modifications).
-  * [RE3 Mod SDK](https://github.com/Gemini-Loboto3/RE3-Mod-SDK)
-  * [RE2 Mod SDK](https://github.com/Gemini-Loboto3/RE2-Mod-SDK)
   * [RE1 Mod SDK](https://github.com/Gemini-Loboto3/RE1-Mod-SDK)
+  * [RE2 Mod SDK](https://github.com/Gemini-Loboto3/RE2-Mod-SDK)
+  * [RE3 Mod SDK](https://github.com/Gemini-Loboto3/RE3-Mod-SDK)
