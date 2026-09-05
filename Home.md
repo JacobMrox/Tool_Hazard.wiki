@@ -30,12 +30,14 @@ These games (1996-1999) run on CAPCOM's own proprietary engine.
 * Font Editor: This is a port of Emuiya's White Day font editor, fun stuff!
 
 # Resident Evil 4
+## 2007 (SOURCENEXT/UBISOFT)
 * GCA DAT: File archives for the PC 2007 version of the game, these are archives containing game data, unpackable and repackable with Tool Hazard. The unpacked data must be placed [as is] in the game's root directory, if you modify them the game will prefer the unpacked data first so any changes will apply to the game.
+## 2014 (UHD)
 
 # Other Features
-* Classic Rebirth: A **must use** quality of life fixes for the original three games to run well on modern systems, complete with controller configuration, better movie players (ffmpeg), mod support and more. By the awesome Gemini-Loboto3.
+* [Classic Rebirth](https://classicrebirth.com/): A **must use** quality of life fixes for the original three games to run well on modern systems, complete with controller configuration, better movie players (ffmpeg), mod support and more. By the awesome Gemini-Loboto3.
   * File Editor: More or less a port of Gemini's file editor tool, this generates PNG images which Classic Rebirth supports as replacement of files.
-  * CR Installer: Easy to use installer and updater for Classic Rebirth, simply click, select the folder where your game is installed, and walla! All installed. Have fun, and don't forget to thank the creator himself (Gemini-Loboto3).
+  * CR Installer: Easy to use installer and updater for Classic Rebirth, simply click, select the folder where your game is installed, and walla! All installed. Have fun, and don't forget to thank the creator himself (Gemini-Loboto3/Gemini DISCbirth).
 
 # More Information
 * You can find more information at the [Resident Evil 123 Modding](https://www.tapatalk.com/groups/residentevil123/) Forum, [Classic RE Modifications Wiki](https://classicremodification.com/doku.php?id=start), among others.
