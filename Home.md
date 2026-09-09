@@ -32,7 +32,13 @@ These games (1996-1999) run on CAPCOM's own proprietary engine.
 # Resident Evil 4
 ## 2007 (SOURCENEXT/UBISOFT)
 * GCA DAT: File archives for the PC 2007 version of the game, these are archives containing game data, unpackable and repackable with Tool Hazard. The unpacked data must be placed [as is] in the game's root directory, if you modify them the game will prefer the unpacked data first so any changes will apply to the game.
+* TGA: Targa texture image file
+* OGG: Vorbis Audio
 ## 2014 (UHD)
+* LFS: Compressed archive
+* UDAS
+* XWB: Audio
+
 
 # Other Features
 * [Classic Rebirth](https://classicrebirth.com/): A **must use** quality of life fixes for the original three games to run well on modern systems, complete with controller configuration, better movie players (ffmpeg), mod support and more. By the awesome Gemini-Loboto3.
