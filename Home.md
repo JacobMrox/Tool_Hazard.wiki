@@ -45,11 +45,11 @@ These games (1996-1999) run on CAPCOM's own proprietary engine.
 * [Classic Rebirth](https://classicrebirth.com/): A **must use** quality of life fixes for the original three games to run well on modern systems, complete with controller configuration, better movie players (ffmpeg), mod support and more. By the awesome Gemini-Loboto3.
   * File Editor: More or less a port of Gemini's file editor tool, this generates PNG images which Classic Rebirth supports as replacement of files.
   * CR Installer: Easy to use installer and updater for Classic Rebirth, simply click, select the folder where your game is installed, and walla! All installed. Have fun, and don't forget to thank the creator himself (Gemini-Loboto3/Gemini DISCbirth).
+* PIX and PS TIM viewe: supports PIX Sheets, TIM Multipacks, and more... if the TIM File has multi-cluts, hold shift and press next / previous to see the other CLUTS.
 
 # More Information
 * You can find more information at the [Resident Evil 123 Modding](https://www.tapatalk.com/groups/residentevil123/) Forum, [Classic RE Modifications Wiki](https://classicremodification.com/doku.php?id=start), among others.
 * For downloading modifications (mods), refer to ModDB and Nexus Mods.
-* The Biohazard PIX and PS TIM viewer supports PIX Sheets, TIM Multipacks, and more... if the TIM File has multi-cluts, hold shift and press next / previous to see the other CLUTS.
 * Mod SDK: Software Development kit for kickstarting your mod (includes DLL sample to do code-changing game modifications).
   * [RE1 Mod SDK](https://github.com/Gemini-Loboto3/RE1-Mod-SDK)
   * [RE2 Mod SDK](https://github.com/Gemini-Loboto3/RE2-Mod-SDK)
