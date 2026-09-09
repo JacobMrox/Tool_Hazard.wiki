@@ -29,7 +29,8 @@ These games (1996-1999) run on CAPCOM's own proprietary engine.
 ## Others
 * Font Editor: This is a port of Emuiya's White Day font editor, fun stuff!
 
-# Resident Evil 4
+# Resident Evil 4 (2005)
+* ESL: Enemy Spawn List, this is common across all versions/platforms.
 ## 2007 (SOURCENEXT/UBISOFT)
 * GCA DAT: File archives for the PC 2007 version of the game, these are archives containing game data, unpackable and repackable with Tool Hazard. The unpacked data must be placed [as is] in the game's root directory, if you modify them the game will prefer the unpacked data first so any changes will apply to the game.
 * TGA: Targa texture image file
